@@ -1,0 +1,4 @@
+/* Global reset — all real styling lives in App.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
